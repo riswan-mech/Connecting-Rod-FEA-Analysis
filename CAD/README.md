@@ -4,5 +4,5 @@ This directory contains the CAD geometry of the connecting rod used in the finit
 
 ## Contents
 - Original connecting rod geometry
-- Modified geometry for topology optimization
+- Original connecting rod drawing
 - Optimized connecting rod geometry
